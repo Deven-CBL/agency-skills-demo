@@ -4,13 +4,11 @@ A demo repository for exercising the Agency Skills workflow: issue → plan → 
 
 ## Getting started
 
-1. Clone the repo:
+Clone the repo:
 
-   ```bash
-   git clone https://github.com/Deven-CBL/agency-skills-demo.git
-   ```
-
-2. (Optional) Run `/setup-agency-skills` to initialize the issue tracker config.
+```bash
+git clone https://github.com/Deven-CBL/agency-skills-demo.git
+```
 
 ## Workflow states
 
